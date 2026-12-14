@@ -1,0 +1,568 @@
+{
+  "type": "compare",
+  "baseline_mode": "search",
+  "candidate_mode": "agent-search",
+  "baseline": {
+    "mode": "search",
+    "cases": [
+      {
+        "index": 1,
+        "name": "bounded-context-strategic-design",
+        "query": "how does bounded context relate to strategic design",
+        "book": null,
+        "top_k": 5,
+        "targets": [
+          "book:Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020",
+          "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+          "book:Software Architecture_ The Hard Parts_ Modern Trade-Off "
+        ],
+        "hit": true,
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "coverage": 0.6666666666666666,
+        "precision_at_k": 1.0,
+        "latency_ms": 11296.788791019935,
+        "repeat": 1,
+        "results": [
+          {
+            "rank": 1,
+            "id": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020__0642",
+            "source_stem": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020",
+            "book_title": "Building Event-Driven Microservices",
+            "section": "",
+            "score": 0.5575465559959412,
+            "relevant": true,
+            "matched_targets": [
+              "book:Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020"
+            ]
+          },
+          {
+            "rank": 2,
+            "id": "Software Architecture_ The Hard Parts_ Modern Trade-Off __0231",
+            "source_stem": "Software Architecture_ The Hard Parts_ Modern Trade-Off ",
+            "book_title": "Software Architecture: The Hard Parts",
+            "section": "Change control",
+            "score": 0.487892210483551,
+            "relevant": true,
+            "matched_targets": [
+              "book:Software Architecture_ The Hard Parts_ Modern Trade-Off "
+            ]
+          },
+          {
+            "rank": 3,
+            "id": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020__0643",
+            "source_stem": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020",
+            "book_title": "Building Event-Driven Microservices",
+            "section": "",
+            "score": 0.46170774102211,
+            "relevant": true,
+            "matched_targets": [
+              "book:Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020"
+            ]
+          },
+          {
+            "rank": 4,
+            "id": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020__0622",
+            "source_stem": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020",
+            "book_title": "Building Event-Driven Microservices",
+            "section": "Business Domains and Bounded Contexts",
+            "score": 0.3997841775417328,
+            "relevant": true,
+            "matched_targets": [
+              "book:Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020"
+            ]
+          },
+          {
+            "rank": 5,
+            "id": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020__0641",
+            "source_stem": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020",
+            "book_title": "Building Event-Driven Microservices",
+            "section": "",
+            "score": 0.39034146070480347,
+            "relevant": true,
+            "matched_targets": [
+              "book:Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020"
+            ]
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "name": "monolith-to-microservices-tradeoffs",
+        "query": "what patterns help when migrating from monolith to microservices and what are the tradeoffs",
+        "book": null,
+        "top_k": 5,
+        "targets": [
+          "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+          "book:Software Architecture_ The Hard Parts_ Modern Trade-Off ",
+          "section:chapter 5",
+          "section:component-based decomposition patterns",
+          "section:identify and size components pattern"
+        ],
+        "hit": true,
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "coverage": 0.4,
+        "precision_at_k": 1.0,
+        "latency_ms": 4682.164500001818,
+        "repeat": 1,
+        "results": [
+          {
+            "rank": 1,
+            "id": "Software Architecture_ The Hard Parts_ Modern Trade-Off __0134",
+            "source_stem": "Software Architecture_ The Hard Parts_ Modern Trade-Off ",
+            "book_title": "Software Architecture: The Hard Parts",
+            "section": "Component-Based Decomposition",
+            "score": 0.9695838689804077,
+            "relevant": true,
+            "matched_targets": [
+              "book:Software Architecture_ The Hard Parts_ Modern Trade-Off "
+            ]
+          },
+          {
+            "rank": 2,
+            "id": "Software Architecture_ The Hard Parts_ Modern Trade-Off __0223",
+            "source_stem": "Software Architecture_ The Hard Parts_ Modern Trade-Off ",
+            "book_title": "Software Architecture: The Hard Parts",
+            "section": "Summary",
+            "score": 0.940937876701355,
+            "relevant": true,
+            "matched_targets": [
+              "book:Software Architecture_ The Hard Parts_ Modern Trade-Off "
+            ]
+          },
+          {
+            "rank": 3,
+            "id": "Microservices Patterns -- Chris Richardson [Richardson, Chris]__0083",
+            "source_stem": "Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+            "book_title": "Microservices Patterns",
+            "section": "1.5. Benefits and drawbacks of the microservice architecture",
+            "score": 0.940285861492157,
+            "relevant": true,
+            "matched_targets": [
+              "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]"
+            ]
+          },
+          {
+            "rank": 4,
+            "id": "Microservices Patterns -- Chris Richardson [Richardson, Chris]__0692",
+            "source_stem": "Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+            "book_title": "Microservices Patterns",
+            "section": "13.2. Strategies for refactoring a monolith to microservices",
+            "score": 0.940068781375885,
+            "relevant": true,
+            "matched_targets": [
+              "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]"
+            ]
+          },
+          {
+            "rank": 5,
+            "id": "Microservices Patterns -- Chris Richardson [Richardson, Chris]__0105",
+            "source_stem": "Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+            "book_title": "Microservices Patterns",
+            "section": "Summary",
+            "score": 0.9332599639892578,
+            "relevant": true,
+            "matched_targets": [
+              "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]"
+            ]
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "name": "consistency-without-2pc",
+        "query": "how to maintain data consistency across microservices without two-phase commit",
+        "book": null,
+        "top_k": 5,
+        "targets": [
+          "book:Designing Data-Intensive Applications_ The Big Ideas Behind",
+          "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+          "book:Understanding Distributed Systems"
+        ],
+        "hit": true,
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "coverage": 0.3333333333333333,
+        "precision_at_k": 0.6,
+        "latency_ms": 5410.24420800386,
+        "repeat": 1,
+        "results": [
+          {
+            "rank": 1,
+            "id": "Microservices Patterns -- Chris Richardson [Richardson, Chris]__0223",
+            "source_stem": "Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+            "book_title": "Microservices Patterns",
+            "section": "Chapter 4. Managing transactions with sagas",
+            "score": 0.941826343536377,
+            "relevant": true,
+            "matched_targets": [
+              "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]"
+            ]
+          },
+          {
+            "rank": 2,
+            "id": "Microservices Patterns -- Chris Richardson [Richardson, Chris]__0228",
+            "source_stem": "Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+            "book_title": "Microservices Patterns",
+            "section": "4.1. Transaction management in a microservice architecture",
+            "score": 0.9361024498939514,
+            "relevant": true,
+            "matched_targets": [
+              "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]"
+            ]
+          },
+          {
+            "rank": 3,
+            "id": "Microservices Patterns -- Chris Richardson [Richardson, Chris]__0144",
+            "source_stem": "Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+            "book_title": "Microservices Patterns",
+            "section": "2.2. Defining an application’s microservice architecture",
+            "score": 0.8637049198150635,
+            "relevant": true,
+            "matched_targets": [
+              "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]"
+            ]
+          },
+          {
+            "rank": 4,
+            "id": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020__0316",
+            "source_stem": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020",
+            "book_title": "Building Event-Driven Microservices",
+            "section": "Maintaining consistent state",
+            "score": 0.8582562804222107,
+            "relevant": false,
+            "matched_targets": []
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "total_cases": 3,
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "avg_coverage": 0.4666666666666666,
+      "avg_precision_at_k": 0.8666666666666667,
+      "avg_latency_ms": 7129.732499675204
+    }
+  },
+  "candidate": {
+    "mode": "agent-search",
+    "cases": [
+      {
+        "index": 1,
+        "name": "bounded-context-strategic-design",
+        "query": "how does bounded context relate to strategic design",
+        "book": null,
+        "top_k": 5,
+        "targets": [
+          "book:Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020",
+          "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+          "book:Software Architecture_ The Hard Parts_ Modern Trade-Off "
+        ],
+        "hit": true,
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "coverage": 0.3333333333333333,
+        "precision_at_k": 1.0,
+        "latency_ms": 59858.618542028125,
+        "repeat": 1,
+        "results": [
+          {
+            "rank": 1,
+            "id": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020__0642",
+            "source_stem": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020",
+            "book_title": "Building Event-Driven Microservices",
+            "section": "",
+            "score": 0.9038,
+            "relevant": true,
+            "matched_targets": [
+              "book:Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020"
+            ]
+          },
+          {
+            "rank": 2,
+            "id": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020__0643",
+            "source_stem": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020",
+            "book_title": "Building Event-Driven Microservices",
+            "section": "",
+            "score": 0.8458,
+            "relevant": true,
+            "matched_targets": [
+              "book:Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020"
+            ]
+          },
+          {
+            "rank": 3,
+            "id": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020__0041",
+            "source_stem": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020",
+            "book_title": "Building Event-Driven Microservices",
+            "section": "Aligning Bounded Contexts with Business Requirements",
+            "score": 0.8349,
+            "relevant": true,
+            "matched_targets": [
+              "book:Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020"
+            ]
+          },
+          {
+            "rank": 4,
+            "id": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020__0037",
+            "source_stem": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020",
+            "book_title": "Building Event-Driven Microservices",
+            "section": "Introduction to Domain-Driven Design and Bounded Contexts",
+            "score": 0.8089,
+            "relevant": true,
+            "matched_targets": [
+              "book:Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020"
+            ]
+          },
+          {
+            "rank": 5,
+            "id": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020__0641",
+            "source_stem": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020",
+            "book_title": "Building Event-Driven Microservices",
+            "section": "",
+            "score": 0.7532,
+            "relevant": true,
+            "matched_targets": [
+              "book:Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020"
+            ]
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "name": "monolith-to-microservices-tradeoffs",
+        "query": "what patterns help when migrating from monolith to microservices and what are the tradeoffs",
+        "book": null,
+        "top_k": 5,
+        "targets": [
+          "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+          "book:Software Architecture_ The Hard Parts_ Modern Trade-Off ",
+          "section:chapter 5",
+          "section:component-based decomposition patterns",
+          "section:identify and size components pattern"
+        ],
+        "hit": true,
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "coverage": 0.2,
+        "precision_at_k": 0.6,
+        "latency_ms": 31090.892208972946,
+        "repeat": 1,
+        "results": [
+          {
+            "rank": 1,
+            "id": "Microservices Patterns -- Chris Richardson [Richardson, Chris]__0083",
+            "source_stem": "Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+            "book_title": "Microservices Patterns",
+            "section": "1.5. Benefits and drawbacks of the microservice architecture",
+            "score": 0.9647,
+            "relevant": true,
+            "matched_targets": [
+              "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]"
+            ]
+          },
+          {
+            "rank": 2,
+            "id": "Microservices Patterns -- Chris Richardson [Richardson, Chris]__0692",
+            "source_stem": "Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+            "book_title": "Microservices Patterns",
+            "section": "13.2. Strategies for refactoring a monolith to microservices",
+            "score": 0.9576,
+            "relevant": true,
+            "matched_targets": [
+              "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]"
+            ]
+          },
+          {
+            "rank": 3,
+            "id": "Microservices Patterns -- Chris Richardson [Richardson, Chris]__0690",
+            "source_stem": "Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+            "book_title": "Microservices Patterns",
+            "section": "13.1. Overview of refactoring to microservices",
+            "score": 0.8401,
+            "relevant": true,
+            "matched_targets": [
+              "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]"
+            ]
+          }
+        ]
+      },
+      {
+        "index": 3,
+        "name": "consistency-without-2pc",
+        "query": "how to maintain data consistency across microservices without two-phase commit",
+        "book": null,
+        "top_k": 5,
+        "targets": [
+          "book:Designing Data-Intensive Applications_ The Big Ideas Behind",
+          "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+          "book:Understanding Distributed Systems"
+        ],
+        "hit": true,
+        "first_relevant_rank": 1,
+        "reciprocal_rank": 1.0,
+        "coverage": 0.3333333333333333,
+        "precision_at_k": 0.8,
+        "latency_ms": 54242.1911249985,
+        "repeat": 1,
+        "results": [
+          {
+            "rank": 1,
+            "id": "Microservices Patterns -- Chris Richardson [Richardson, Chris]__0223",
+            "source_stem": "Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+            "book_title": "Microservices Patterns",
+            "section": "Chapter 4. Managing transactions with sagas",
+            "score": 0.9789,
+            "relevant": true,
+            "matched_targets": [
+              "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]"
+            ]
+          },
+          {
+            "rank": 2,
+            "id": "Microservices Patterns -- Chris Richardson [Richardson, Chris]__0228",
+            "source_stem": "Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+            "book_title": "Microservices Patterns",
+            "section": "4.1. Transaction management in a microservice architecture",
+            "score": 0.9694,
+            "relevant": true,
+            "matched_targets": [
+              "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]"
+            ]
+          },
+          {
+            "rank": 3,
+            "id": "Microservices Patterns -- Chris Richardson [Richardson, Chris]__0226",
+            "source_stem": "Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+            "book_title": "Microservices Patterns",
+            "section": "4.1. Transaction management in a microservice architecture",
+            "score": 0.9627,
+            "relevant": true,
+            "matched_targets": [
+              "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]"
+            ]
+          },
+          {
+            "rank": 4,
+            "id": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020__0316",
+            "source_stem": "Building event-driven microservices _ leveraging -- Adam Bellemare -- First edition, Sebastopol, CA, 2020",
+            "book_title": "Building Event-Driven Microservices",
+            "section": "Maintaining consistent state",
+            "score": 0.9505,
+            "relevant": false,
+            "matched_targets": []
+          },
+          {
+            "rank": 5,
+            "id": "Microservices Patterns -- Chris Richardson [Richardson, Chris]__0144",
+            "source_stem": "Microservices Patterns -- Chris Richardson [Richardson, Chris]",
+            "book_title": "Microservices Patterns",
+            "section": "2.2. Defining an application’s microservice architecture",
+            "score": 0.9399,
+            "relevant": true,
+            "matched_targets": [
+              "book:Microservices Patterns -- Chris Richardson [Richardson, Chris]"
+            ]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "total_cases": 3,
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "avg_coverage": 0.2888888888888889,
+      "avg_precision_at_k": 0.8000000000000002,
+      "avg_latency_ms": 48397.233958666526
+    }
+  },
+  "case_deltas": [
+    {
+      "index": 1,
+      "name": "bounded-context-strategic-design",
+      "query": "how does bounded context relate to strategic design",
+      "baseline": {
+        "mode": "search",
+        "hit": true,
+        "rank": 1,
+        "coverage": 0.6666666666666666,
+        "precision_at_k": 1.0,
+        "latency_ms": 11296.788791019935
+      },
+      "candidate": {
+        "mode": "agent-search",
+        "hit": true,
+        "rank": 1,
+        "coverage": 0.3333333333333333,
+        "precision_at_k": 1.0,
+        "latency_ms": 59858.618542028125
+      },
+      "delta": {
+        "coverage": -0.3333333333333333,
+        "precision_at_k": 0.0,
+        "latency_ms": 48561.82975100819
+      }
+    },
+    {
+      "index": 2,
+      "name": "monolith-to-microservices-tradeoffs",
+      "query": "what patterns help when migrating from monolith to microservices and what are the tradeoffs",
+      "baseline": {
+        "mode": "search",
+        "hit": true,
+        "rank": 1,
+        "coverage": 0.4,
+        "precision_at_k": 1.0,
+        "latency_ms": 4682.164500001818
+      },
+      "candidate": {
+        "mode": "agent-search",
+        "hit": true,
+        "rank": 1,
+        "coverage": 0.2,
+        "precision_at_k": 0.6,
+        "latency_ms": 31090.892208972946
+      },
+      "delta": {
+        "coverage": -0.2,
+        "precision_at_k": -0.4,
+        "latency_ms": 26408.727708971128
+      }
+    },
+    {
+      "index": 3,
+      "name": "consistency-without-2pc",
+      "query": "how to maintain data consistency across microservices without two-phase commit",
+      "baseline": {
+        "mode": "search",
+        "hit": true,
+        "rank": 1,
+        "coverage": 0.3333333333333333,
+        "precision_at_k": 0.6,
+        "latency_ms": 5410.24420800386
+      },
+      "candidate": {
+        "mode": "agent-search",
+        "hit": true,
+        "rank": 1,
+        "coverage": 0.3333333333333333,
+        "precision_at_k": 0.8,
+        "latency_ms": 54242.1911249985
+      },
+      "delta": {
+        "coverage": 0.0,
+        "precision_at_k": 0.20000000000000007,
+        "latency_ms": 48831.94691699464
+      }
+    }
+  ],
+  "summary_delta": {
+    "hit_rate": 0.0,
+    "mrr": 0.0,
+    "avg_coverage": -0.1777777777777777,
+    "avg_precision_at_k": -0.06666666666666654,
+    "avg_latency_ms": 41267.50145899132
+  }
+}

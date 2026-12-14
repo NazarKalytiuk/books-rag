@@ -1,0 +1,6 @@
+#!/bin/zsh
+set -euo pipefail
+
+SCRIPT_DIR="${0:A:h}"
+cd "$SCRIPT_DIR/google-rag"
+exec "$SCRIPT_DIR/.venv/bin/google-rag" "$@"

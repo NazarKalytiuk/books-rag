@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# Book files: large and copyrighted, never versioned
+books/
+
+# Generated data (indexes, caches, download queue state)
+rag/data/chromadb/
+rag/data/ocr_cache/
+rag/data/downloads/
+google-rag/data/
+
+# Binaries and build output
+lightpanda
+veo/output/
+
+# Separate git repository
+book7/
+
+# Secrets and machine-local settings
+.env
+.env.*
+.claude/settings.local.json

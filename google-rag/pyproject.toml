@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "google-rag"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "chromadb>=0.5",
+    "click>=8.1",
+    "ebooklib>=0.18",
+    "google-cloud-aiplatform>=1.71",
+    "python-dotenv>=1.0",
+    "requests>=2.31",
+]
+
+[project.scripts]
+google-rag = "google_rag.cli:cli"
+
+[tool.setuptools.packages.find]
+where = ["src"]

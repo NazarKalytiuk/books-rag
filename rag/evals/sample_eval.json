@@ -1,0 +1,7 @@
+{
+  "cases": [
+    {"name": "bounded-context-strategic-design", "query": "how does bounded context relate to strategic design", "top_k": 5, "relevant": {"book_titles": ["Learning Domain-Driven Design", "Building Event-Driven Microservices", "Microservices Patterns", "Software Architecture: The Hard Parts"]}},
+    {"name": "monolith-to-microservices-tradeoffs", "query": "what patterns help when migrating from monolith to microservices and what are the tradeoffs", "top_k": 5, "relevant": {"book_titles": ["Microservices Patterns", "Software Architecture: The Hard Parts"], "sections": ["Chapter 5", "Identify and Size Components Pattern", "Chapter 5. Component-Based Decomposition Patterns"]}},
+    {"name": "consistency-without-2pc", "query": "how to maintain data consistency across microservices without two-phase commit", "top_k": 5, "relevant": {"book_titles": ["Understanding Distributed Systems", "Designing Data-Intensive Applications", "Microservices Patterns"]}}
+  ]
+}

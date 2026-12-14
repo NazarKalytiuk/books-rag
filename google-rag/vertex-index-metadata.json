@@ -1,0 +1,15 @@
+{
+  "config": {
+    "dimensions": 3072,
+    "approximateNeighborsCount": 150,
+    "distanceMeasureType": "DOT_PRODUCT_DISTANCE",
+    "featureNormType": "UNIT_L2_NORM",
+    "shardSize": "SHARD_SIZE_SMALL",
+    "algorithmConfig": {
+      "treeAhConfig": {
+        "leafNodeEmbeddingCount": 1000,
+        "leafNodesToSearchPercent": 10
+      }
+    }
+  }
+}

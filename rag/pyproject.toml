@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=0.5",
+    "sentence-transformers>=3.0",
+    "click>=8.1",
+    "requests>=2.31",
+    "docling>=2.0",
+    "ebooklib>=0.18",
+    "beautifulsoup4>=4.12",
+    "fastapi>=0.110",
+    "uvicorn>=0.27",
+    # Writing library.toml (rag.catalog); tomllib only reads TOML
+    "tomli-w>=1.0",
+    # Apple Vision OCR for images inside EPUBs (rag.image_ocr)
+    "pyobjc-framework-Vision>=10; sys_platform == 'darwin'",
+    "pyobjc-framework-Quartz>=10; sys_platform == 'darwin'",
+]
+
+[project.scripts]
+rag = "rag.cli:cli"
+rag-server = "rag.server:main"
+rag-mcp = "rag.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

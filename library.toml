@@ -1,0 +1,506 @@
+# Library catalog: how each book in books/ is ingested and what it is.
+# Ingest commands keep it up to date; see rag/src/rag/catalog.py for the fields.
+# Edits by hand are fine, but comments are not preserved when a command rewrites it.
+
+[[book]]
+file = "A Philosophy of Software Design -- John Ousterhout [Ousterhout, John] -- 2019 -- Yaknyam Press, Palo Alto, CA -- 90d1d979269e19a7f7e0f889c76bdf8f -- Anna’s Archive.epub"
+year = 2019
+status = "complete"
+
+[[book]]
+file = "A Practicioner's Guide to Software Test Desing -- Copeland, Lee -- Software Testing, 11th printing, 2003;2010 -- Artech House Publishers; Artech House -- 9781580537322 -- ab8858a538a92e2172fd4d2493a038cc -- Anna’s.epub"
+year = 2003
+status = "complete"
+
+[[book]]
+file = "adaptive_code_agile_coding_with_design_patterns_and_solid_principles.pdf"
+title = "Adaptive Code: Agile coding with design patterns and SOLID principles"
+edition = 2
+year = 2017
+status = "complete"
+skip_pages = "1-12,443-762"
+lang = "en-US"
+
+[[book]]
+file = "API Design Patterns -- John J_ (JJ) Geewax -- 2021 -- Manning Publications -- e757cd84bd73e4357994b49a8b77fcbb -- Anna’s Archive.epub"
+year = 2021
+status = "complete"
+
+[[book]]
+file = "API Security in Action (Neil Madden).epub"
+year = 2020
+status = "complete"
+
+[[book]]
+file = "Architecture Modernization _ Socio-technical Alignment of -- Tune, Nick, Perrin, Jean-Georges -- 2023;2024 -- Manning Publications Co_ LLC -- isbn13 9781633438156 -- 81cd18afbbba3bb319a319a962954bbf -- Anna’s Archive.epub"
+title = "Architecture Modernization"
+year = 2024
+status = "complete"
+
+[[book]]
+file = "Building Event-Driven Microservices_ Leveraging -- Adam Bellemare -- 2, 2025 oct 21 -- O'Reilly Media, Inc_ -- c33231f753de4b66c26f7270dfa63c3e -- Anna’s Archive.epub"
+edition = 2
+year = 2025
+status = "complete"
+
+[[book]]
+file = "Clean Code Cookbook Recipes to Improve the Design and -- Maximiliano Contieri; -- 1, PS, 2023 -- O'Reilly Media, Incorporated -- isbn13 9781098144722 -- 976993b85e921f0e0d0f57424e29416f -- Anna’s Archive.pdf"
+title = "Clean Code Cookbook"
+year = 2023
+status = "complete"
+skip_pages = "1-12,414-431"
+lang = "en-US"
+
+[[book]]
+file = "Code Complete -- McConnell, Steve.epub"
+edition = 2
+year = 2004
+status = "complete"
+
+[[book]]
+file = "Container Security_ Fundamental Technology Concepts That -- Liz Rice -- 2, 2025 nov 11 -- O'Reilly Media, Incorporated -- isbn13 9788341627674 -- 9716260788d1beb71ee784e4ad25d362 -- Anna’s Archive.epub"
+edition = 2
+year = 2025
+status = "complete"
+
+[[book]]
+file = "Continuous API Management, 2nd Edition -- Mehdi Medjaoui & Erik Wilde & Ronnie Mitra & Mike Amundsen -- 2, 2021 -- O'Reilly Media, Incorporated -- isbn13 9781098103514 -- cfa7b3a013a419929f39896832a5fbca -- Anna’s Archive.pdf"
+title = "Continuous API Management"
+edition = 2
+year = 2021
+status = "complete"
+skip_pages = "1-13,426-467"
+lang = "en-US"
+
+[[book]]
+file = "Continuous Deployment_ Enable Faster Feedback, Safer -- Valentina Servile -- 2024-10 -- O'Reilly Media -- 31e2c01a5dd4b44b3956683d9cee3730 -- Anna’s Archive.epub"
+year = 2024
+status = "complete"
+
+[[book]]
+file = "Design Patterns Design Patterns_ Elements of Reusable -- Erich Gamma -- 1995 -- Addison-Wesley Longman, Incorporated -- 9780321700704 -- 4a87fa8af4ef56960cd18abc8efacbb4 -- Anna’s Archive.epub"
+year = 1994
+status = "complete"
+
+[[book]]
+file = "Designing Data-Intensive Applications_ The Big Ideas Behind -- Martin Kleppmann, Chris Riccomini -- 2, 2026 feb 18 -- O'Reilly Media -- 9f9b32db687e6c13a941acc13423d299 -- Anna’s Archive.pdf"
+title = "Designing Data-Intensive Applications"
+edition = 2
+year = 2026
+status = "complete"
+skip_pages = "1-12,633-673"
+lang = "en-US"
+
+[[book]]
+file = "Domain-Driven Design _ Tackling Complexity in the Heart of -- Evans, Eric, Ross Venables -- 20_ print, 2014;2004 -- Pearson Education Limited (US -- isbn13 9780132181266 -- aacb14d65da1c754e286c4dc3f86bb4f -- Anna’s Archive.epub"
+title = "Domain-Driven Design (Eric Evans)"
+year = 2003
+status = "complete"
+
+[[book]]
+file = "Effective Platform Engineering (MEAP V05) -- Ajay Chankramath, Nic Cheneweth, Bryan Oliver, Sean Alvarez -- all 11 chapters, 2025 -- Manning -- 35f391f472e70e36c13dc7ca36fa25bc -- Anna’s Archive.pdf"
+title = "Effective Platform Engineering"
+year = 2025
+status = "meap"
+skip_pages = "1-12,429"
+lang = "en-US"
+
+[[book]]
+file = "Effective Software Testing _ A Developer's Guide -- Maurício Aniche -- 1, 2022 -- Manning Publications Co_ LLC; Manning -- isbn13 9781633439931 -- b7aa8506e30090390c0bb4ca1188735f -- Anna’s Archive.epub"
+year = 2022
+status = "complete"
+
+[[book]]
+file = "Effective Typescript _ 83 Specific Ways to Improve Your -- Dan Vanderkam; -- 2, US, 2024 -- O'Reilly Media, Incorporated -- isbn13 9781098155063 -- fd6335b82a4088dbfc6c8c050a9447e5 -- Anna’s Archive.pdf"
+title = "Effective TypeScript"
+edition = 2
+year = 2024
+status = "complete"
+skip_pages = "1-12,390-403"
+lang = "en-US"
+
+[[book]]
+file = "Enterprise Integration Patterns_ Designing, Building, and -- Gregor Hohpe, Bobby Woolf -- 1, FR, 2003.epub"
+year = 2003
+status = "complete"
+
+[[book]]
+file = "essential.node.js.security.for.webapp.pdf"
+title = "Essential Node.js Security"
+status = "complete"
+skip_pages = "1-5,7-10"
+lang = "en-US"
+
+[[book]]
+file = "Foundations of Software Testing - ISTQB Certification -- Erik van Veenendaal, Rex Black, Dorothy Graham -- 5, 2025 -- Cengage Learning EMEA -- 9781473795884 -- e7cebbd95ca9499a7cea18d1f1e6b443 -- Anna’s Archive.epub"
+edition = 5
+year = 2025
+status = "complete"
+
+[[book]]
+file = "Fundamentals of Software Architecture_ A Modern Engineering -- Mark Richards -- 2, 2025 -- O'Reilly Media -- afcbf6a4ca13dc689e7879cf2ff7c594 -- Anna’s Archive.epub"
+edition = 2
+year = 2025
+status = "complete"
+
+[[book]]
+file = "Get Your Hands Dirty on Clean Architecture_ Build 'clean' -- Tom Hombergs, Gernot Starke -- 2nd ed_, PT, 2023 -- Packt Publishing, Limited -- isbn13 9781805125914 -- b648411c0eecc3459b070ce285f2a643 -- Anna’s Archive.pdf"
+title = "Get Your Hands Dirty on Clean Architecture"
+edition = 2
+year = 2023
+status = "complete"
+skip_pages = "1-12,159-168"
+lang = "en-US"
+
+[[book]]
+file = "Grokking Algorithms, Second Edition -- Aditya Y_ Bhargava -- 2, 2024 -- Manning Publications Co_ -- f3f05de167f90eb4a826cd7966d36a86 -- Anna’s Archive.epub"
+edition = 2
+year = 2024
+status = "complete"
+
+[[book]]
+file = "Grokking Software Architecture (MEAP, with minimal TOC) -- Matt Erman -- chapters 1 to 7 of 15, 2026 -- Manning Publications -- 4dd28fde3295bb7df8a752dd4adc2a76 -- Anna’s Archive.pdf"
+title = "Grokking Software Architecture"
+year = 2026
+status = "meap"
+skip_pages = "1-12,377"
+lang = "en-US"
+
+[[book]]
+file = "Hexagonal Architecture Explained -- Alistair Cockburn, Juan Manuel Garrido de Paz -- 1st, None -- d5daca432e1eb1cf4928eff25acf7264 -- Anna’s Archive.epub"
+title = "Hexagonal Architecture Explained"
+year = 2024
+status = "complete"
+
+[[book]]
+file = "Implementing Service Level Objectives A Practical Guide To -- Alex Hidalgo -- 2020 -- O'Reilly Media, Incorporated -- 5891b132eb0259244843b5fd0a8385e1 -- Anna’s Archive.epub"
+year = 2020
+status = "complete"
+
+[[book]]
+file = "Just Use Postgres! -- Denis Magda -- 1, 2025 -- Manning Publications Co_ LLC -- isbn13 9781633435698 -- b789b407831ee68974d289a031db9349 -- Anna’s Archive.epub"
+year = 2025
+status = "complete"
+
+[[book]]
+file = "Kubernetes Best Practices_ Blueprints for Building -- Brendan Burns, Eddie Villalba, Dave Strebel, and Lachlan -- 2023 -- O'Reilly Media, Incorporated -- isbn13 9781098142117 -- 9dc0c886fb43df9e1d54d1491a54168f -- Anna’s Ar.epub"
+edition = 2
+year = 2023
+status = "early-release"
+
+[[book]]
+file = "Kubernetes in Action, Second Edition_ Deploying and managing -- Marko Lukša, Kevin Conner -- 2, 2026 mar 31 -- Manning Publications Co_ LLC; Manning -- isbn13 9781617297618 -- 4c7035b5ce13b91c0b1260be9d25ef6c -- Anna’s Arch.pdf"
+title = "Kubernetes in Action"
+edition = 2
+year = 2026
+status = "complete"
+skip_pages = "1-20,673-690"
+lang = "en-US"
+
+[[book]]
+file = "Learning Domain-Driven Design_ Aligning Software -- Vladik Khononov -- 2021 -- O'Reilly Media, Incorporated -- 9781098100131 -- 836e59c6290cd1ac13c8f43c9661f7ee -- Anna’s Archive.epub"
+year = 2021
+status = "complete"
+
+[[book]]
+file = "Learning OpenTelemetry_ Setting Up and Operating a Modern -- Ted Young and Austin Parker -- 1, PT, 2024 -- Oreilly & Associates Inc -- isbn13 9781098147181 -- a83c1270c8b66ce620d6b1df95ca4752 -- Anna’s Archive.pdf"
+title = "Learning OpenTelemetry"
+year = 2024
+status = "complete"
+skip_pages = "1-12,162-170"
+lang = "en-US"
+
+[[book]]
+file = "Learning test-driven development _ a polyglot guide to -- Saleem Siddiqui -- 1, FR, 2021 -- O'Reilly Media, Incorporated; O'Reilly Media -- 9781098106447 -- 3e88cc8366ea6ac132251fa9b2a99650 -- Anna’s Archive.pdf"
+title = "Learning Test-Driven Development"
+year = 2021
+status = "complete"
+skip_pages = "1-12,267-280"
+lang = "en-US"
+
+[[book]]
+file = "Logic for Programmers -- Hillel Wayne -- 2025 -- Hillel Wayne -- 7f905cea3b751dfb25095a36b2427782 -- Anna’s Archive.epub"
+year = 2025
+status = "complete"
+
+[[book]]
+file = "Microservices Patterns -- Chris Richardson [Richardson, Chris] -- 2018 -- Manning Publications -- 4286f2841258de6fa1f21eeef08d8457 -- Anna’s Archive.epub"
+year = 2018
+status = "complete"
+
+[[book]]
+file = "Modern Angular -- Armen Vardanyan -- 2024 -- Manning Publications Co_ LLC -- isbn13 9781633436923 -- 290ff542d08a6cf70525d16064ce0336 -- Anna’s Archive.epub"
+year = 2024
+status = "complete"
+
+[[book]]
+file = "MongoDB 8_0 in Action, Third Edition -- Arek Borucki -- 3rd, 2025 -- Manning Publications Co_ LLC -- isbn13 9781633436077 -- 3b98d104f3c2ac985c3275c823b89bee -- Anna’s Archive.epub"
+title = "MongoDB 8.0 in Action"
+edition = 3
+year = 2025
+status = "complete"
+
+[[book]]
+file = "Node_js Cookbook, 5th Edition_ Practical recipes for -- Bethany Griggs & Manuel Spigolon -- 2024 -- Packt Publishing Pvt Ltd -- 5ab0b3a049030e6f5a97c3c99a7fd906 -- Anna’s Archive.epub"
+edition = 5
+year = 2024
+status = "complete"
+
+[[book]]
+file = "Node_js Design Patterns_ Level up your Node_js skills, 4th -- Luciano Mammino, Mario Casciaro -- Expert Insight, 4, 2025 -- Packt Publishing Limited -- isbn13 9781803235431 -- 98ab790ef9b0907091552ce432f38980 -- Anna’s Arch.epub"
+edition = 4
+year = 2025
+status = "complete"
+
+[[book]]
+file = "OAuth 2 in Action -- Justin Richer, Antonio Sanso -- Simon & Schuster, [N_p_], 2017 -- Manning Publications Co_ LLC -- isbn13 9781617293276 -- c84a4ce0ef5489ba46864cac880f3ad0 -- Anna’s Archive.pdf"
+title = "OAuth 2 in Action"
+year = 2017
+status = "complete"
+skip_pages = "1-12,353-362"
+lang = "en-US"
+
+[[book]]
+file = "Observability Engineering_ Achieving Production Excellence -- Charity Majors, Liz Fong-Jones, George Miranda -- 2, 2026 -- O'Reilly Media, -- isbn13 9781098179922 -- 2fa52b9be7f2e46d5ff84e84ae482531 -- Anna’s Archive.pdf"
+title = "Observability Engineering"
+edition = 2
+year = 2026
+status = "complete"
+skip_pages = "1-12,616-633"
+lang = "en-US"
+
+[[book]]
+file = "OpenID Connect in Action -- Prabath Siriwardena.pdf"
+title = "OpenID Connect in Action"
+status = "complete"
+skip_pages = "1-12"
+lang = "en-US"
+
+[[book]]
+file = "Patterns of Distributed Systems -- Unmesh Joshi -- Addison-Wesley Signature - A Martin Fowler Signature Book, -- Addison-Wesley Professional; Pearson -- 9780080504704 -- 17ca82ad3526b17150d2f9b24de788f3 -- Anna’s .epub"
+year = 2023
+status = "complete"
+
+[[book]]
+file = "Patterns of Enterprise Application Architecture -- Fowler, Martin -- 1, 2012 -- Addison-Wesley Professional -- 9780133065206 -- 2f4897225aebcf7548d8da315cf4c53f -- Anna’s Archive.epub"
+year = 2002
+status = "complete"
+
+[[book]]
+file = "Platform Engineering_ A Guide for Technical, Product, and -- Camille Fournier, Ian Nowland -- 2024 -- O'Reilly Media, Incorporated -- isbn13 9781098153649 -- 17552bdc7d135c5477291d732df7562a -- Anna’s Archive.epub"
+title = "Platform Engineering (Fournier & Nowland)"
+year = 2024
+status = "complete"
+
+[[book]]
+file = "Platform Enterprise_ Reframing Platform Engineering to -- Lesley Cordero -- None -- 14f7b20af43e5ae97bef95a983f64d9f -- Anna’s Archive.epub"
+status = "early-release"
+
+[[book]]
+file = "PostgreSQL 14 Internals -- Egor Rogov; [translated by] Liudmila Mantrova -- 1, 2023 -- POSTGRES PROFESSIONAL`NY`I -- isbn13 9785604597040 -- 26b7522a1b2f17ea2bd82364eb4bd0a2 -- Anna’s Archive.pdf"
+title = "PostgreSQL 14 Internals"
+year = 2023
+status = "complete"
+skip_pages = "1-12,620-629"
+lang = "en-US"
+
+[[book]]
+file = "PostgreSQL Mistakes and How to Avoid Them -- Jimmy Angelakos -- 1, 2025 -- Manning Publications -- 3fae7a4c20e4d269f31a9f4ce53e88b9 -- Anna’s Archive.pdf"
+title = "PostgreSQL Mistakes and How to Avoid Them"
+year = 2025
+status = "complete"
+skip_pages = "1-12,227-234"
+lang = "en-US"
+
+[[book]]
+file = "Practical MongoDB Aggregations -- Paul Done -- 2024 -- Packt Publishing Pvt_ Ltd_ -- 5567aa6eb593ceb9f54f43c7fc319f9f -- Anna’s Archive.epub"
+year = 2024
+status = "complete"
+
+[[book]]
+file = "Programming Rust_ Fast, Safe Systems Development, 3rd ed_ -- Jim Blandy, Jason Orendorff, Leonora F_ S_ Tindall, Leonora -- 3, 2025 -- O'Reilly Media, -- isbn13 9781098176174 -- 9f3b78db518bb83094ce81148bc30865 -- Anna’s Ar.epub"
+edition = 3
+year = 2025
+status = "early-release"
+
+[[book]]
+file = "Property-Based Testing with PropEr, Erlang, and Elixir -- Fred Hebert -- Pragmatic Bookshelf -- 4f9a9ba25fa185b738b8f5b7e8426984 -- Anna’s Archive.epub"
+year = 2019
+status = "complete"
+
+[[book]]
+file = "Redis Stack for Application Modernization _ Build Real-time -- Luigi Fugaro and Mirko Ortensi -- 1st, 2023 -- Packt Publishing Pvt Ltd -- 9781837637591 -- b23475ed6f6b4e2788786e8844ee2d2e -- Anna’s Archive.epub"
+year = 2023
+status = "complete"
+
+[[book]]
+file = "Refactoring_ Improving the Design of Existing Code (2nd -- Martin Fowler; Kent Beck -- Pearson Education (US), [Place of publication not -- 9780134757599 -- a87e2b9543219dccfb09183cc4aa5e1e -- Anna’s Archive.epub"
+edition = 2
+year = 2018
+status = "complete"
+
+[[book]]
+file = "Release it!_ design and deploy production-ready software -- Michael T_ Nygard -- The pragmatic programmers, Raleigh, N_C, North Carolina, -- Pragmatic -- 9780978739218 -- 8487f6f1a0c96e5d2c84cad9bdbcd8d8 -- Anna’s.epub"
+edition = 2
+year = 2018
+status = "complete"
+
+[[book]]
+file = "Scalable Application Development with NestJS_ Leverage REST, -- Pacifique Linjanja; -- 2024 -- Packt Publishing, Limited -- isbn13 9781835468609 -- b7400bab0ebe59a1feaee89e981f53f4 -- Anna’s Archive.pdf"
+title = "Scalable Application Development with NestJS"
+year = 2025
+status = "complete"
+skip_pages = "1-12,589-612"
+lang = "en-US"
+
+[[book]]
+file = "Site Reliability Engineering _ How Google Runs Production -- Betsy Beyer, Chris Jones, Niall Richard Murphy, Jennifer -- First edition, April 2016, -- isbn13 9781491929124 -- e532ab40644bf2cc0bdceb0a6266325d -- Anna’s Archiv.pdf"
+title = "Site Reliability Engineering"
+edition = 1
+year = 2016
+status = "complete"
+skip_pages = "1-12,536-550"
+lang = "en-US"
+
+[[book]]
+file = "Software Architecture_ The Hard Parts_ Modern Trade-Off -- Neal Ford & Mark Richards & Pramod Sadalage & Zhamak -- 1, PS, 2021 -- O'Reilly Media, -- 9781492086895 -- 6950227a31acfed97529b3bc852d7a9c -- Anna’s Arch-1.epub"
+year = 2021
+status = "complete"
+
+[[book]]
+file = "Software Supply Chain Security_ Securing the End-to-end -- Cassie Crossley -- 1, PT, 2024 -- O'Reilly Media, Incorporated -- isbn13 9781098133672 -- e87a2123f83ae6ce0a358a32cf4a82ad -- Anna’s Archive.pdf"
+title = "Software Supply Chain Security"
+year = 2024
+status = "complete"
+skip_pages = "1-13,221-242"
+lang = "en-US"
+
+[[book]]
+file = "Specification by Example _ How Successful Teams Deliver the -- Gojko Adzic -- 1st, First Edition, FR, 2011 -- Manning Publications Co_ LLC -- isbn13 9781617290084 -- 92c46ff698d8b1f8bf4263498e334423 -- Anna’s Archi.pdf"
+title = "Specification by Example"
+year = 2011
+status = "complete"
+skip_pages = "1-12,22-24,274-295"
+lang = "en-US"
+
+[[book]]
+file = "SQL Antipatterns, Volume 1_ Avoiding the Pitfalls of -- Bill Karwin -- The Pragmatic Programmers, 1, 2022 -- The Pragmatic Bookshelf -- 9781680508987 -- 467fe9ab096a27aa84aa056964f59435 -- Anna’s Archive.epub"
+year = 2022
+status = "complete"
+
+[[book]]
+file = "SQL cookbook _ query solutions and techniques for all SQL -- Anthony Molinaro, database developer; Robert W De Graaf -- 1, 2, 2021 -- O'Reilly Media, -- 9781098100148 -- 577a0d3b8b6cab574af87d51b4bbd166 -- Anna’s .epub"
+edition = 2
+year = 2021
+status = "complete"
+
+[[book]]
+file = "SQL performance explained _ everything developers need to -- Winand, Markus -- 2023 -- Markus Winand (2012) -- 9783950307825 -- b79c845d256b32dd765f4e2b6599f364 -- Anna’s Archive.epub"
+year = 2012
+status = "complete"
+
+[[book]]
+file = "Team Topologies_ Organizing Business and Technology for Fast -- Matthew Skelton, Manuel Pais -- 2, 2025 -- IT Revolution -- isbn13 9781966280002 -- 224c48d665a00d96c55fe8fb334039c3 -- Anna’s Archive.epub"
+edition = 2
+year = 2025
+status = "complete"
+
+[[book]]
+file = "Testing Web APIs -- Mark Winteringham -- 1, 2022 -- Manning Publications Co_ LLC -- 9781617299537 -- 46344452b1f4eb7008626dda55972553 -- Anna’s Archive.epub"
+year = 2022
+status = "complete"
+
+[[book]]
+file = "The Official MongoDB Guide -- Rachelle Palmer, Jeffrey Allen, Parker Faucher, Alison Huh, -- 1, 2025 -- Packt Publishing, Limited -- isbn13 9781837021970 -- 5e8e00a51519e748ccddb419e03c6a8b -- Anna’s Archive.pdf"
+title = "The Official MongoDB Guide"
+year = 2025
+status = "complete"
+skip_pages = "1-13,349-368"
+lang = "en-US"
+
+[[book]]
+file = "The Robert C_ Martin Clean Code Collection (Collection) -- Robert C_ Martin -- 2011 -- Pearson Education Limited (US titles) -- 612876f643c2168770b83cb8dba23e07 -- Anna’s Archive.pdf"
+title = "The Robert C. Martin Clean Code Collection"
+year = 2011
+status = "complete"
+skip_pages = "1-13,771-788"
+lang = "en-US"
+
+[[book]]
+file = "The Rust Programming Language, 3rd Edition -- Steve Klabnik, Carol Nichols, Chris Krycho -- 3 - converted, 2026 -- No Starch Press -- dedd8a3f7a8b7be7917a030f2a7be056 -- Anna’s Archive.pdf"
+title = "The Rust Programming Language"
+edition = 3
+year = 2026
+status = "complete"
+skip_pages = "1-12,775-796"
+lang = "en-US"
+
+[[book]]
+file = "The Site Reliability Workbook_ Practical Ways to Implement -- Betsy Beyer, Niall Richard Murphy, David K_ Rensin, Kent -- 2018 -- O’Reilly Media -- 9d130d76b94de433cba34080b8cdbf61 -- Anna’s Archive.pdf"
+title = "The Site Reliability Workbook"
+year = 2018
+status = "complete"
+skip_pages = "1-12,486-508"
+lang = "en-US"
+
+[[book]]
+file = "Tidy First__ A Personal Exercise in Empirical Software -- Kent Beck -- O'Reilly Media, Sebastopol, 2023 -- O'Reilly Media, Incorporated -- 9781098151218 -- d2cc174e517feaee8f31418657e9e118 -- Anna’s Archive.epub"
+year = 2023
+status = "complete"
+
+[[book]]
+file = "Total Typescript - The Essentials -- Matt Pocock & Taylor Bell -- None -- No Starch Press -- 744ad0fa0c06cb14441288df60d0cf70 -- Anna’s Archive.pdf"
+title = "Total TypeScript: The Essentials"
+status = "complete"
+skip_pages = "1-12,523-545"
+lang = "en-US"
+
+[[book]]
+file = "TypeScript Cookbook, Final Release -- Stefan Baumgartner -- 1, PS, 2023 -- O'Reilly Media, Incorporated -- 9781098136628 -- 7a704b28b2bdb17e1526745a173c141a -- Anna’s Archive.epub"
+year = 2023
+status = "complete"
+
+[[book]]
+file = "Understanding Distributed Systems -- Roberto Vitillo -- b886eb783bd176ca803783a3f1beeaa0 -- Anna’s Archive.epub"
+status = "complete"
+
+[[book]]
+file = "Understanding Eventsourcing_ Planning and Implementing -- Martin Dilger -- 2024 -- 28bf127349523bf8974db9f83d8bae42 -- Anna’s Archive.pdf"
+title = "Understanding Eventsourcing"
+year = 2024
+status = "complete"
+skip_pages = "1-5,650"
+lang = "en-US"
+
+[[book]]
+file = "Unit Testing Principles, Practices, and Patterns_ Effective -- Vladimir Khorikov; Safari, an O'Reilly Media Company -- 1st, First Edition, PS, 2019 -- 9781617296277 -- 496fe0817dd934196ad04f8fe779c57e -- Anna’s Ar.epub"
+year = 2020
+status = "complete"
+
+[[book]]
+file = "Web Application Security_ Exploitation and Countermeasures -- Andrew Hoffman -- 2, 2nd ed_, PS, 2024 -- O'Reilly Media, Incorporated -- isbn13 9781098143909 -- 4f1ecc10a91ad0902444863c226b33c4 -- Anna’s Archive.pdf"
+title = "Web Application Security"
+edition = 2
+year = 2024
+status = "complete"
+skip_pages = "1-12,431-444"
+lang = "en-US"
+
+[[book]]
+file = "Web Performance in Action _ Building Faster Web Pages -- Jeremy L Wagner; Ethan Marcotte -- Simon & Schuster, [N_p_], 2016 -- Manning Publications -- 9781617293771 -- 7432f8ff47ea9446d134c70d9fe5f76a -- Anna’s Arc.epub"
+year = 2016
+status = "complete"
+
+[[book]]
+file = "Working Effectively with Legacy Code (Robert C_ Martin -- Feathers, Michael C_ -- Robert C_ Martin series, 14th printing, 2013;2005 -- Pearson -- 9780131177055 -- 35684a245959d4e1798e65b25533de8a -- Anna’s Archive.epub"
+year = 2004
+status = "complete"
+
+[[book]]
+file = "Your Code as a Crime Scene_ Use Forensic Techniques to -- Adam Tornhill -- The Pragmatic Programmer, 2 (Book version_ P1_0—February -- Pragmatic -- cae7ffb6d159103200fb0e868b960712 -- Anna’s Archive.pdf"
+title = "Your Code as a Crime Scene"
+edition = 2
+year = 2024
+status = "complete"
+skip_pages = "1-8,299-318"
+lang = "en-US"
